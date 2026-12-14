@@ -74,7 +74,8 @@ h1 em { font-style: italic; color: var(--copper); }
 .lead { max-width: 460px; margin: 22px 0 0; color: var(--muted); }
 .hero-actions, .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
 .hero-note { margin: 16px 0 0; font-size: 14px; color: var(--muted); }
-.portrait { position: relative; margin: 0 0 0 28px; }
+.portrait { position: relative; margin: 0 0 0 28px; overflow: visible; border-radius: 0; }
+.portrait-crop { display: block; position: relative; overflow: hidden; }
 .portrait::before {
   content: ""; position: absolute; inset: 18px -18px -18px 18px; border: 1px solid var(--copper);
 }
@@ -91,6 +92,7 @@ h1 em { font-style: italic; color: var(--copper); }
   max-width: var(--max); margin: 0 auto; padding: 72px 28px;
   display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 48px; align-items: center;
 }
+.media-crop { display: block; min-width: 0; overflow: hidden; }
 .band img { width: 100%; height: 420px; object-fit: cover; object-position: center 18%; filter: grayscale(0.2); }
 .band h2 { font-size: clamp(40px, 5vw, 64px); line-height: 0.98; }
 .band p { color: rgba(243, 239, 230, 0.78); }
@@ -117,7 +119,7 @@ h1 em { font-style: italic; color: var(--copper); }
 .module h3 { margin-top: 8px; font-size: 36px; }
 .module p { margin: 8px 0 0; color: var(--muted); }
 .gallery { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 16px; }
-.gallery figure { margin: 0; }
+.gallery figure { margin: 0; overflow: hidden; }
 .gallery img { width: 100%; height: 420px; object-fit: contain; object-position: center; background: var(--paper-2); }
 .gallery figcaption { margin-top: 8px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; }
 .note { margin: 14px 0 0; color: var(--muted); font-size: 14px; }
@@ -173,5 +175,11 @@ form.hidden, .form-ok { display: none; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .portrait img { animation: settle 1.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
+  .reveal-ready .portrait img {
+    transform: none;
+    scale: 1.06;
+    transition: scale 2.2s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .reveal-ready .portrait img[data-revealed] { scale: 1; }
 }
 @keyframes settle { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }

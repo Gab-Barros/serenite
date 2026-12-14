@@ -20,9 +20,22 @@
     ".shot",
     ".faq details",
     ".float-wa",
+    ".stats > *",
+    ".band-grid > div",
+    ".head",
+    ".rows > .row",
+    ".modules > .module",
+    ".gallery > figure",
+    ".two > article",
+    ".enroll-grid > *",
+    ".hero-copy",
+    ".pills > *",
+    ".grid6 > .tile",
+    ".shots > figure",
+    ".card.enroll > *",
   ].join(",");
 
-  const zoom = ".portrait img, .cover > img, .quote-band img, .split > img";
+  const zoom = ".portrait img, .cover > img, .quote-band img, .split img, .band-grid img, .panel > img, .orb";
   const fades = [...document.querySelectorAll(fade)];
   const zooms = [...document.querySelectorAll(zoom)];
   const counts = new Map();

@@ -16,7 +16,20 @@
     .step,
     .shot,
     .faq details,
-    .float-wa
+    .float-wa,
+    .stats > *,
+    .band-grid > div,
+    .head,
+    .rows > .row,
+    .modules > .module,
+    .gallery > figure,
+    .two > article,
+    .enroll-grid > *,
+    .hero-copy,
+    .pills > *,
+    .grid6 > .tile,
+    .shots > figure,
+    .card.enroll > *
   ) {
     opacity: 0;
     transform: translateY(1.5rem);
@@ -43,7 +56,20 @@
     .step,
     .shot,
     .faq details,
-    .float-wa
+    .float-wa,
+    .stats > *,
+    .band-grid > div,
+    .head,
+    .rows > .row,
+    .modules > .module,
+    .gallery > figure,
+    .two > article,
+    .enroll-grid > *,
+    .hero-copy,
+    .pills > *,
+    .grid6 > .tile,
+    .shots > figure,
+    .card.enroll > *
   )[data-revealed] {
     opacity: 1;
     transform: none;
@@ -58,12 +84,12 @@
     opacity: 1;
   }
 
-  .reveal-ready :is(.portrait img, .cover > img, .quote-band img, .split > img) {
+  .reveal-ready :is(.portrait img, .cover > img, .quote-band img, .split img, .band-grid img, .panel > img, .orb) {
     transform: scale(1.06);
     transition: transform 2.2s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
-  .reveal-ready :is(.portrait img, .cover > img, .quote-band img, .split > img)[data-revealed] {
+  .reveal-ready :is(.portrait img, .cover > img, .quote-band img, .split img, .band-grid img, .panel > img, .orb)[data-revealed] {
     transform: none;
   }
 
@@ -90,13 +116,17 @@
 }
 
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .card img,
-  .shot img {
+  .gallery-grid > .card img,
+  .shot img,
+  .gallery figure img,
+  .shots img {
     transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
-  .card:hover img,
-  .shot:hover img {
+  .gallery-grid > .card:hover img,
+  .shot:hover img,
+  .gallery figure:hover img,
+  .shots figure:hover img {
     transform: scale(1.04);
   }
 }
