@@ -1,0 +1,102 @@
+@media (prefers-reduced-motion: no-preference) {
+  .reveal-ready :is(
+    .hero-grid > div,
+    .cover-sheet,
+    .proof li,
+    .quote,
+    .split > div,
+    .section-head,
+    .theme,
+    .trail > li,
+    .gallery-grid > .card,
+    .panel,
+    .capture-grid > *,
+    .footer-grid > *,
+    .card-link,
+    .step,
+    .shot,
+    .faq details,
+    .float-wa
+  ) {
+    opacity: 0;
+    transform: translateY(1.5rem);
+    transition:
+      opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--reveal-delay, 0s);
+  }
+
+  .reveal-ready :is(
+    .hero-grid > div,
+    .cover-sheet,
+    .proof li,
+    .quote,
+    .split > div,
+    .section-head,
+    .theme,
+    .trail > li,
+    .gallery-grid > .card,
+    .panel,
+    .capture-grid > *,
+    .footer-grid > *,
+    .card-link,
+    .step,
+    .shot,
+    .faq details,
+    .float-wa
+  )[data-revealed] {
+    opacity: 1;
+    transform: none;
+  }
+
+  .reveal-ready .header {
+    opacity: 0;
+    transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .reveal-ready .header[data-revealed] {
+    opacity: 1;
+  }
+
+  .reveal-ready :is(.portrait img, .cover > img, .quote-band img, .split > img) {
+    transform: scale(1.06);
+    transition: transform 2.2s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .reveal-ready :is(.portrait img, .cover > img, .quote-band img, .split > img)[data-revealed] {
+    transform: none;
+  }
+
+  .reveal-ready .kicker::before {
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .reveal-ready [data-revealed] .kicker::before {
+    transform: scaleX(1);
+    transition-delay: 0.12s;
+  }
+
+  .portrait {
+    overflow: hidden;
+    border-radius: 18px 18px 0 0;
+  }
+
+  .nav a,
+  .card-link h3 {
+    transition: color 0.35s ease, border-color 0.35s ease;
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card img,
+  .shot img {
+    transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .card:hover img,
+  .shot:hover img {
+    transform: scale(1.04);
+  }
+}

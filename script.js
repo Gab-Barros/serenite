@@ -32,7 +32,7 @@ form.addEventListener("submit", (event) => {
 
   form.classList.remove("invalid");
   const text = [
-    "Olá! Vi a página da Formação Serenité e quero entrar na lista de interesse.",
+    "Olá! Vi a Formação em Rinomodelação da Serenité e quero me inscrever.",
     `Nome: ${nome}`,
     `WhatsApp: ${whatsapp}`,
     `Atuação: ${atuacao}`,
