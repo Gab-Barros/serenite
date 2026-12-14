@@ -172,6 +172,21 @@ h1 em, h2 em { font-style: italic; color: var(--lime); }
   font-size: 18px;
 }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+}
+.cta-note {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+.path .cta-note { color: rgba(250, 249, 244, 0.62); }
+.proof a { display: block; }
+.proof a:hover strong { text-decoration: underline; text-underline-offset: 5px; }
 .hero-note { margin: 18px 0 0; font-size: 14px; color: rgba(250, 249, 244, 0.62); }
 .portrait { position: relative; width: 100%; margin-bottom: -1px; }
 .portrait img {
@@ -523,7 +538,7 @@ form.hidden { display: none; }
 
 @media (max-width: 640px) {
   .gallery-grid, .theme-grid, .facts { grid-template-columns: 1fr; }
-  .hero-actions, .hero-actions .btn { width: 100%; }
+  .hero-actions, .hero-actions .btn, .cta-row, .cta-row .btn { width: 100%; }
   .trail li { grid-template-columns: 64px 1fr; gap: 16px; }
   .trail li::before { left: 31px; top: 58px; }
   .trail span { width: 64px; height: 64px; font-size: 15px; }
