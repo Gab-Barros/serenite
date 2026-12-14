@@ -381,11 +381,21 @@ form.hidden { display: none; }
   max-width: var(--max);
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 1.3fr 1fr 1fr;
-  gap: 32px;
+  grid-template-columns: 1.35fr 0.8fr 0.85fr;
+  gap: 40px 48px;
+  align-items: start;
 }
-.footer img { width: 200px; background: var(--ivory); border-radius: 8px; padding: 10px; }
-.footer p { color: rgba(247, 242, 235, 0.72); margin: 16px 0 0; max-width: 320px; }
+.footer-brand {
+  display: grid;
+  grid-template-columns: 148px minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+}
+.footer img { width: 148px; background: var(--ivory); border-radius: 8px; padding: 10px; }
+.footer-note {
+  margin: 0;
+  color: rgba(247, 242, 235, 0.72);
+}
 .footer h3 {
   margin: 0;
   font-family: var(--sans);
@@ -395,12 +405,14 @@ form.hidden { display: none; }
   font-weight: 600;
   color: #e4c7a4;
 }
-.footer a { display: block; margin-top: 8px; color: rgba(247, 242, 235, 0.86); }
+.footer a,
+.footer-place { display: block; margin-top: 10px; color: rgba(247, 242, 235, 0.86); }
 .footer a:hover { color: white; }
+.footer-place { color: rgba(247, 242, 235, 0.72); }
 .legal {
   max-width: var(--max);
-  margin: 32px auto 0;
-  padding-top: 16px;
+  margin: 36px auto 0;
+  padding-top: 18px;
   border-top: 1px solid rgba(247, 242, 235, 0.14);
   color: rgba(247, 242, 235, 0.5);
   font-size: 13px;
@@ -445,6 +457,8 @@ form.hidden { display: none; }
   }
   .nav.open { display: flex; }
   .split, .steps, .proof ul, .capture-grid, .footer-grid, .faq { grid-template-columns: 1fr; columns: 1; }
+  .footer-brand { grid-template-columns: 120px minmax(0, 1fr); }
+  .legal { padding-right: 72px; }
   .faq { columns: 1; }
   .split img { order: 0; height: 460px; }
   .card-link { grid-template-columns: 42px 1fr; }
