@@ -72,12 +72,25 @@ button { cursor: pointer; }
   border-bottom: 1px solid transparent;
   padding-bottom: 2px;
 }
-.nav a.btn-small { color: var(--ink-soft); border-bottom-color: transparent; }
+.nav a.btn-small {
+  color: var(--ink-soft);
+  border-bottom-color: transparent;
+  padding: 8px 14px;
+  border-radius: 4px;
+  line-height: 1.2;
+  transition: background 0.2s ease, color 0.2s ease;
+}
 .nav a:hover { color: var(--ink); }
+.nav a.btn-small:hover {
+  background: var(--ink);
+  color: var(--ivory);
+  border-bottom-color: transparent;
+}
 .nav a.is-active {
   color: var(--ink);
   border-bottom-color: var(--gold);
 }
+.nav a.btn-small.is-active { border-bottom-color: transparent; }
 .menu-btn {
   display: none;
   width: 44px;
