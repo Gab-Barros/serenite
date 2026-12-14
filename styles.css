@@ -261,16 +261,12 @@ h1 em, h2 em { font-style: italic; color: var(--lime); }
   line-height: 1.15;
   font-weight: 500;
 }
-.quote-ask {
-  margin: 0 0 18px;
-  font-family: var(--sans);
-  font-size: 18px;
-  font-weight: 400;
-  font-style: italic;
-  line-height: 1.4;
+.quote h2 + p {
+  margin: 20px 0 0;
+  max-width: 34em;
   color: var(--ink-soft);
+  font-size: 18px;
 }
-.quote blockquote p:last-child { margin: 0; }
 .quote cite { margin-top: 22px; font-style: normal; font-size: 14px; letter-spacing: 0.04em; color: var(--muted); }
 
 .split {
